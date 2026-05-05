@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>StepWise Video</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="app-body">
+
+<header class="top-bar">
+  <div class="title-group">
+    <h1 class="app-title" id="entryHeading">Video</h1>
+    <p class="subtitle" id="entryDetails">Details</p>
+  </div>
+
+  <a href="library.html" class="top-action">Library</a>
+</header>
+
+<main class="app-main">
+
+  <div class="card">
+    <a class="back-link" href="library.html">&larr; Back to Library</a>
+
+    <h2 id="videoSectionTitle">Video</h2>
+
+    <iframe
+      id="mainVideoFrame"
+      width="100%"
+      height="315"
+      src=""
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="card" id="tutorialCard">
+    <h2>Tutorial</h2>
+
+    <iframe
+      id="tutorialFrame"
+      width="100%"
+      height="250"
+      src=""
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</main>
+
+<nav class="bottom-nav">
+  <a href="index.html" class="nav-item">
+    <span>Home</span>
+  </a>
+
+  <a href="library.html" class="nav-item active">
+    <span>Library</span>
+  </a>
+
+  <a href="add.html" class="nav-item">
+    <span>Add</span>
+  </a>
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>

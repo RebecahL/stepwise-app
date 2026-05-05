@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>StepWise Library</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="app-body">
+
+<header class="top-bar centered-top-bar">
+  <div class="top-spacer"></div>
+
+  <div class="title-group centered-title-group">
+    <h1 class="app-title">StepWise</h1>
+    <p class="subtitle">Library</p>
+  </div>
+
+  <a href="#" class="top-action" onclick="toggleSearch(); return false;">Search</a>
+</header>
+
+<main class="app-main">
+
+  <section id="searchSection" class="search-overlay-section card hidden-search">
+    <h2>Search Videos</h2>
+
+    <label for="searchInput">Search by step name, event name, semester, year, or video type</label>
+    <input id="searchInput" type="text" placeholder="Search videos" oninput="searchEntries()">
+
+    <button onclick="showRecentEntries()">Recent Uploads</button>
+    <button onclick="closeSearch()">Close</button>
+
+    <div id="searchResults"></div>
+  </section>
+
+  <section class="card">
+    <h2>All Stored Videos</h2>
+    <div id="entryList"></div>
+  </section>
+
+</main>
+
+<nav class="bottom-nav">
+  <a href="index.html" class="nav-item">
+    <span>Home</span>
+  </a>
+
+  <a href="library.html" class="nav-item active">
+    <span>Library</span>
+  </a>
+
+  <a href="add.html" class="nav-item">
+    <span>Add</span>
+  </a>
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>

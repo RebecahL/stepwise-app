@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Video</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="app-body">
+
+<header class="top-bar">
+  <div class="title-group">
+    <h1 class="app-title">StepWise</h1>
+    <p class="subtitle" id="formSubtitle">Add a Video</p>
+  </div>
+
+  <a href="library.html" class="top-action">Library</a>
+</header>
+
+<main class="app-main">
+
+  <div class="card">
+    <h2 id="formHeading">Add a Video</h2>
+
+    <label for="videoType">Video Type</label>
+    <select id="videoType" onchange="toggleFields()">
+      <option value="Single Step">Single Step</option>
+      <option value="Performance">Performance</option>
+    </select>
+
+    <label for="stepName">Step Name</label>
+    <input id="stepName" type="text" placeholder="Enter step name">
+
+    <label for="eventName">Event Name</label>
+    <input id="eventName" type="text" placeholder="Enter event name">
+
+    <label for="semester">Semester</label>
+    <input id="semester" type="text" placeholder="Example: Fall">
+
+    <label for="year">Year</label>
+    <input id="year" type="text" placeholder="Example: 2024">
+
+    <label for="videoTitle">Video Title</label>
+    <input id="videoTitle" type="text" placeholder="Example: Entrance Step or Full Performance">
+
+    <label for="videoURL">Video URL</label>
+    <input id="videoURL" type="text" placeholder="Paste YouTube link or embed URL">
+
+    <div id="tutorialSection">
+      <label for="tutorialURL">Tutorial URL</label>
+      <input id="tutorialURL" type="text" placeholder="Paste tutorial YouTube link or embed URL">
+    </div>
+
+    <button id="saveButton" onclick="saveEntry()">Save Video</button>
+  </div>
+
+</main>
+
+<nav class="bottom-nav">
+  <a href="index.html" class="nav-item">
+    <span>Home</span>
+  </a>
+
+  <a href="library.html" class="nav-item">
+    <span>Library</span>
+  </a>
+
+  <a href="add.html" class="nav-item active">
+    <span>Add</span>
+  </a>
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>
